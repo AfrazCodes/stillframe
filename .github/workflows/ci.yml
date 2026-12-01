@@ -1,0 +1,30 @@
+name: macOS build and tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: xcodebuild -version
+      - name: Debug build
+        run: ./scripts/build.sh
+      - name: Universal release build
+        run: ./scripts/build.sh --release
+      - name: Resolution and project checks
+        run: ./scripts/check.sh
+      - name: Synthetic media checks (no screen or microphone access)
+        run: ./scripts/check-media.sh

@@ -1,0 +1,25 @@
+# Local builds, exported apps, recordings, and diagnostic captures
+/build/
+/dist/
+/DerivedData/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.zip
+
+# Machine-specific Xcode and macOS files
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+# Signing material and local configuration
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
