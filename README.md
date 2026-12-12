@@ -6,6 +6,12 @@ Stillframe is a native macOS screen recorder for people who use Accessibility Zo
 
 Recordings are saved locally. No account, server, analytics, or upload service is involved.
 
+[Watch the related video on YouTube](https://youtu.be/uKirBJU6UG8).
+
+![Stillframe app showing display, resolution, frame rate, codec, audio, and save-folder controls](docs/images/stillframe.png)
+
+*The screenshot shows standard capture mode. Turn on **Keep the entire screen** to keep Accessibility Zoom out of your recording.*
+
 ## Features
 
 - Full-display recording with an option to keep Accessibility Zoom out of the video.

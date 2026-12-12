@@ -12,7 +12,8 @@ with (root / 'Sources/Stillframe/Info.plist').open('rb') as stream:
 if not all(part.isdigit() for part in version.split('.')):
     raise SystemExit('Expected a numeric release version.')
 files = {root / name for name in (
-    '.gitignore', 'README.md', 'LICENSE', 'CONTRIBUTING.md', 'PRIVACY.md', 'CHANGELOG.md'
+    '.gitignore', 'README.md', 'LICENSE', 'CONTRIBUTING.md', 'PRIVACY.md', 'CHANGELOG.md',
+    'docs/images/stillframe.png'
 )}
 allowed = {
     'Sources': {'.swift', '.plist', '.entitlements'},
